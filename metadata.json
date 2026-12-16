@@ -1,0 +1,6 @@
+{
+  "name": "EP Therapy Clinic – Elite Performance Therapy",
+  "description": "Sports therapy, cupping therapy, Graston soft tissue mobilisation, injury manipulation, and sports massage clinic in Preston, United Kingdom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
