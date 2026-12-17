@@ -270,7 +270,7 @@ export function BookingForm({
             value={treatment}
             onChange={(e) => setTreatment(e.target.value)}
             aria-invalid={Boolean(fieldErrors.treatment)}
-            className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20"
+            className="mt-1.5 min-h-[44px] w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20"
           >
             <option value="">Select a treatment or consultation...</option>
             {TREATMENT_OPTIONS.map((option) => (
@@ -284,7 +284,7 @@ export function BookingForm({
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor={compact ? 'modal-date' : 'contact-date'}
             className="block text-xs font-semibold uppercase tracking-wide text-[#101B2D]"
@@ -299,14 +299,14 @@ export function BookingForm({
             value={preferredDate}
             onChange={(e) => setPreferredDate(e.target.value)}
             aria-invalid={Boolean(fieldErrors.preferredDate)}
-            className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20 tabular-nums"
+            className="mt-1.5 min-h-[44px] w-full min-w-0 appearance-none rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20 tabular-nums"
           />
           {fieldErrors.preferredDate && (
             <p className="mt-1 text-xs text-red-600">{fieldErrors.preferredDate}</p>
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label
             htmlFor={compact ? 'modal-time' : 'contact-time'}
             className="block text-xs font-semibold uppercase tracking-wide text-[#101B2D]"
@@ -319,7 +319,7 @@ export function BookingForm({
             value={preferredTime}
             onChange={(e) => setPreferredTime(e.target.value)}
             aria-invalid={Boolean(fieldErrors.preferredTime)}
-            className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20"
+            className="mt-1.5 min-h-[44px] w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#080B12] focus:border-[#224EA2] focus:outline-none focus:ring-2 focus:ring-[#224EA2]/20"
           >
             <option value="">Select a time window...</option>
             {PREFERRED_TIME_SLOTS.map((slot) => (

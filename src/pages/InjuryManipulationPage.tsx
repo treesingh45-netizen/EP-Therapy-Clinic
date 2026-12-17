@@ -63,26 +63,26 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
   return (
     <div>
       {/* Hero Section */}
-      <section className="bg-[#101B2D] py-16 text-white md:py-24">
+      <section className="bg-[#101B2D] py-12 text-white sm:py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="flex flex-col justify-center lg:col-span-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#5486C6]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#5486C6]">
                 Manual &amp; Joint Therapy
               </p>
-              <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-5xl headline-balance">
+              <h1 className="mt-3 font-display text-[28px] font-extrabold leading-[1.16] tracking-tight sm:text-4xl lg:text-5xl headline-balance">
                 Injury Manipulation in Preston
               </h1>
-              <p className="mt-5 text-base leading-relaxed text-slate-300">
+              <p className="mt-4 sm:mt-5 text-[15px] leading-[1.65] sm:text-base sm:leading-relaxed text-slate-300">
                 Thoughtful, safety-led manual therapy addressing mechanical back discomfort, neck
                 stiffness, shoulder restriction, limb conditions, and sports-related injuries—always
                 matched to your tolerance and clinical screening.
               </p>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-7 sm:mt-8 flex flex-wrap gap-4">
                 <button
                   type="button"
                   onClick={() => onOpenBooking('Injury Manipulation')}
-                  className="inline-flex min-h-[46px] items-center justify-center rounded-lg bg-[#224EA2] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#5486C6] cursor-pointer"
+                  className="inline-flex min-h-[46px] w-full sm:w-auto items-center justify-center rounded-lg bg-[#224EA2] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#5486C6] cursor-pointer"
                 >
                   BOOK INJURY MANIPULATION
                 </button>
@@ -103,27 +103,27 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
       </section>
 
       {/* Common Concerns Covered */}
-      <section className="py-16 md:py-24 bg-[#F3F6FA]">
+      <section className="py-12 sm:py-16 md:py-24 bg-[#F3F6FA]">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#224EA2]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#224EA2]">
               Conditions &amp; Presentations
             </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101B2D] sm:text-4xl headline-balance">
+            <h2 className="mt-2 font-display text-[25px] font-bold leading-[1.2] text-[#101B2D] sm:text-3xl lg:text-4xl headline-balance">
               Common Concerns Addressed with Manual Therapy
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-600">
+            <p className="mt-4 text-[15px] leading-[1.65] sm:text-base sm:leading-relaxed text-slate-600">
               Below are the primary musculoskeletal concerns supported at EP Therapy Clinic. Every
               appointment begins with an individual assessment to confirm whether manual therapy is
               safe and appropriate for your specific symptoms.
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
             {MANIPULATION_CONDITIONS.map((condition) => (
               <article
                 key={condition.id}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7"
+                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 sm:p-7"
               >
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-[#5486C6]">
@@ -151,17 +151,17 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
       </section>
 
       {/* Treatment Process & Lower-Limb Spotlight */}
-      <section className="py-16 md:py-24 bg-white">
+      <section className="py-12 sm:py-16 md:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#224EA2]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#224EA2]">
                 Step-by-Step Care
               </p>
-              <h2 className="mt-2 font-display text-3xl font-bold text-[#101B2D] sm:text-4xl">
+              <h2 className="mt-2 font-display text-[25px] font-bold leading-[1.2] text-[#101B2D] sm:text-3xl lg:text-4xl">
                 Our Manual Therapy Process
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-600">
+              <p className="mt-4 text-[15px] leading-[1.65] sm:text-base sm:leading-relaxed text-slate-600">
                 Hands-on manipulation and mobilisation should never feel rushed or unpredictable. We
                 walk through each stage openly with you.
               </p>
@@ -199,14 +199,14 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
                 fallbackTitle="Lower Limb & Plantar Mobility Support"
               />
 
-              <div className="rounded-2xl border border-slate-200 bg-[#101B2D] p-7 text-white">
+              <div className="rounded-2xl border border-slate-200 bg-[#101B2D] p-5 sm:p-7 text-white">
                 <div className="flex items-center gap-2.5 text-[#5486C6]">
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-                  <p className="text-xs font-semibold uppercase tracking-[0.16em]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em]">
                     Suitability &amp; Safety Standards
                   </p>
                 </div>
-                <h3 className="mt-2 font-display text-2xl font-bold">
+                <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold">
                   Careful Screening Comes First
                 </h3>
                 <ul className="mt-4 space-y-3 text-sm leading-relaxed text-slate-300">
@@ -227,22 +227,22 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
       </section>
 
       {/* Potential Benefits */}
-      <section className="py-16 md:py-20 bg-[#F3F6FA]">
+      <section className="py-12 sm:py-16 md:py-20 bg-[#F3F6FA]">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#224EA2]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#224EA2]">
               Realistic Expectations
             </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101B2D]">
+            <h2 className="mt-2 font-display text-[25px] font-bold leading-[1.2] text-[#101B2D] sm:text-3xl">
               Potential Benefits of Structured Manual Therapy
             </h2>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-8 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-3">
             {POTENTIAL_BENEFITS.map((benefit) => (
               <div
                 key={benefit.title}
-                className="rounded-2xl border border-slate-200 bg-white p-7"
+                className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7"
               >
                 <div className="flex items-center gap-2 text-[#224EA2]">
                   <Activity className="h-5 w-5" aria-hidden="true" />
@@ -264,10 +264,10 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
         subheading="Clear answers on screening, joint mobilisation, and what to expect during your visit."
       />
 
-      <section className="bg-[#224EA2] py-14 text-white">
+      <section className="bg-[#224EA2] py-12 sm:py-14 text-white">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-5 sm:px-8 md:flex-row md:items-center">
           <div>
-            <h2 className="font-display text-2xl font-bold sm:text-3xl">
+            <h2 className="font-display text-2xl font-bold leading-snug sm:text-3xl">
               Book an Injury Assessment in Preston
             </h2>
             <p className="mt-2 text-sm text-blue-100">
@@ -278,7 +278,7 @@ export function InjuryManipulationPage({ onOpenBooking }: InjuryManipulationPage
           <button
             type="button"
             onClick={() => onOpenBooking('Injury Manipulation')}
-            className="inline-flex min-h-[46px] shrink-0 items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-bold text-[#224EA2] transition-colors hover:bg-slate-100 cursor-pointer"
+            className="inline-flex min-h-[46px] w-full md:w-auto shrink-0 items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-bold text-[#224EA2] transition-colors hover:bg-slate-100 cursor-pointer"
           >
             BOOK AN APPOINTMENT
           </button>

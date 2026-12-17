@@ -11,18 +11,18 @@ export function PoliciesSection({ activePolicyId, onTogglePolicy }: PoliciesSect
     <section
       id="clinic-policies"
       aria-labelledby="policies-heading"
-      className="py-16 md:py-20 bg-[#F3F6FA] border-t border-slate-200/80"
+      className="py-12 sm:py-16 md:py-20 bg-[#F3F6FA] border-t border-slate-200/80"
     >
       <div className="mx-auto max-w-5xl px-5 sm:px-8">
-        <div className="rounded-2xl border border-[#224EA2]/20 bg-white p-6 sm:p-8 mb-8">
+        <div className="rounded-2xl border border-[#224EA2]/20 bg-white p-5 sm:p-8 mb-7 sm:mb-8">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#224EA2]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#224EA2]">
                 Draft Governance &amp; Clinic Policies
               </p>
               <h2
                 id="policies-heading"
-                className="mt-1.5 font-display text-2xl font-bold text-[#101B2D] sm:text-3xl"
+                className="mt-1.5 font-display text-[23px] leading-[1.2] font-bold text-[#101B2D] sm:text-3xl"
               >
                 Booking, Cancellation &amp; Website Policies
               </h2>
@@ -52,16 +52,16 @@ export function PoliciesSection({ activePolicyId, onTogglePolicy }: PoliciesSect
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => onTogglePolicy(policy.id)}
-                  className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left transition-colors hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#224EA2] cursor-pointer"
+                  className="flex w-full items-center justify-between gap-3 px-4 py-4 sm:px-6 text-left transition-colors hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#224EA2] cursor-pointer"
                 >
                   <div>
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-[#5486C6]">
                       {policy.category}
                     </span>
-                    <h3 className="mt-0.5 font-display text-base font-bold text-[#101B2D]">
+                    <h3 className="mt-0.5 font-display text-[15px] leading-snug font-bold text-[#101B2D] sm:text-base">
                       {policy.title}
                     </h3>
-                    <p className="mt-0.5 text-xs text-slate-500">{policy.summary}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-500">{policy.summary}</p>
                   </div>
                   <ChevronDown
                     className={`h-5 w-5 shrink-0 text-[#224EA2] transition-transform duration-200 ${
@@ -71,7 +71,7 @@ export function PoliciesSection({ activePolicyId, onTogglePolicy }: PoliciesSect
                   />
                 </button>
                 {isOpen && (
-                  <div className="border-t border-slate-100 bg-[#F3F6FA]/40 px-6 py-5">
+                  <div className="border-t border-slate-100 bg-[#F3F6FA]/40 px-4 py-4 sm:px-6 sm:py-5">
                     <ul className="space-y-2.5 text-sm leading-relaxed text-slate-700 list-disc pl-5">
                       {policy.clauses.map((clause) => (
                         <li key={clause}>{clause}</li>

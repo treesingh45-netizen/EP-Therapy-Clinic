@@ -11,32 +11,32 @@ export function CuppingPage({ onOpenBooking }: CuppingPageProps) {
   return (
     <div>
       {/* Page Hero */}
-      <section className="bg-[#101B2D] py-16 text-white md:py-24">
+      <section className="bg-[#101B2D] py-12 sm:py-16 text-white md:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="flex flex-col justify-center lg:col-span-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#5486C6]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#5486C6]">
                 Specialist Decompression Therapy
               </p>
-              <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-5xl headline-balance">
+              <h1 className="mt-2.5 font-display text-[28px] leading-[1.16] font-extrabold tracking-tight sm:mt-3 sm:text-4xl lg:text-5xl headline-balance">
                 Cupping Therapy in Preston
               </h1>
-              <p className="mt-5 text-base leading-relaxed text-slate-300">
+              <p className="mt-4 text-[15px] leading-relaxed text-slate-300 sm:mt-5 sm:text-base">
                 EP Therapy Clinic provides four distinct cupping approaches—Wet Cupping (Hijama),
                 Dry Cupping, Glass Cupping, and Bamboo Cupping—performed in a calm, hygienic
                 clinical setting tailored to your comfort and health screening.
               </p>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
                 <button
                   type="button"
                   onClick={() => onOpenBooking('Cupping Therapy – Dry Cupping')}
-                  className="inline-flex min-h-[46px] items-center justify-center rounded-lg bg-[#224EA2] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#5486C6] cursor-pointer"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center rounded-lg bg-[#224EA2] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#5486C6] sm:w-auto cursor-pointer"
                 >
                   BOOK CUPPING THERAPY
                 </button>
                 <a
                   href="#cupping-modalities"
-                  className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 sm:w-auto"
                 >
                   <span>Compare All 4 Types</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -58,43 +58,45 @@ export function CuppingPage({ onOpenBooking }: CuppingPageProps) {
       </section>
 
       {/* Four Types of Cupping */}
-      <section id="cupping-modalities" className="py-16 md:py-24 bg-[#F3F6FA]">
+      <section id="cupping-modalities" className="py-12 sm:py-16 md:py-24 bg-[#F3F6FA]">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#224EA2]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#224EA2]">
               Four Cupping Modalities
             </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#101B2D] sm:text-4xl headline-balance">
+            <h2 className="mt-2 font-display text-[25px] leading-[1.2] font-bold text-[#101B2D] sm:text-3xl lg:text-4xl headline-balance">
               Wet (Hijama), Dry, Glass &amp; Bamboo Cupping Explained
             </h2>
-            <p className="mt-4 text-base text-slate-600">
+            <p className="mt-3.5 text-[15px] leading-relaxed text-slate-600 sm:mt-4 sm:text-base">
               Each method applies controlled negative pressure to gently lift superficial skin and
               fascial layers. Mohsin helps determine the safest and most appropriate method during
               your initial consultation.
             </p>
           </div>
 
-          <div className="mt-12 space-y-8">
+          <div className="mt-9 sm:mt-12 space-y-6 sm:space-y-8">
             {CUPPING_TYPES.map((type) => (
               <article
                 key={type.id}
                 id={type.id}
-                className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-9 shadow-xs"
+                className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-9 shadow-xs"
               >
-                <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-6 md:flex-row md:items-center">
+                <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-5 sm:pb-6 md:flex-row md:items-center">
                   <div>
                     <span className="text-xs font-semibold uppercase tracking-wider text-[#5486C6]">
                       {type.number}. Cupping Modality
                     </span>
-                    <h3 className="mt-1 font-display text-2xl font-bold text-[#101B2D] sm:text-3xl">
+                    <h3 className="mt-1 font-display text-[22px] leading-[1.2] font-bold text-[#101B2D] sm:text-3xl">
                       {type.name}
                     </h3>
-                    <p className="mt-1 text-sm font-medium text-[#224EA2]">{type.tagline}</p>
+                    <p className="mt-1.5 text-sm font-medium leading-snug text-[#224EA2]">
+                      {type.tagline}
+                    </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => onOpenBooking(`Cupping Therapy – ${type.name}`)}
-                    className="inline-flex min-h-[42px] shrink-0 items-center justify-center rounded-lg bg-[#224EA2] px-5 py-2 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#193b7d] cursor-pointer"
+                    className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center rounded-lg bg-[#224EA2] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#193b7d] md:w-auto cursor-pointer"
                   >
                     Request {type.name}
                   </button>
@@ -177,9 +179,9 @@ export function CuppingPage({ onOpenBooking }: CuppingPageProps) {
       </section>
 
       {/* Bamboo & Hygiene Spotlight + Aftercare */}
-      <section className="py-16 md:py-24 bg-white">
+      <section className="py-12 sm:py-16 md:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-5">
               <ClinicImage
                 src="/images/stocksnap-bamboo-wood.jpg"
@@ -191,19 +193,19 @@ export function CuppingPage({ onOpenBooking }: CuppingPageProps) {
             </div>
 
             <div className="flex flex-col justify-center lg:col-span-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#224EA2]">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#224EA2]">
                 Safety &amp; Post-Session Care
               </p>
-              <h2 className="mt-2 font-display text-3xl font-bold text-[#101B2D] sm:text-4xl">
+              <h2 className="mt-2 font-display text-[25px] leading-[1.2] font-bold text-[#101B2D] sm:text-3xl lg:text-4xl">
                 Hygiene Standards &amp; Cupping Aftercare
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-600">
+              <p className="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-base">
                 Strict infection-control practice underpins every cupping appointment—especially Wet
                 Cupping (Hijama). Single-use sterile blades, medical-grade gloves, antiseptic skin
                 prep, and regulated sharps disposal are maintained as standard.
               </p>
 
-              <div className="mt-6 rounded-2xl border border-slate-200 bg-[#F3F6FA] p-6">
+              <div className="mt-6 rounded-2xl border border-slate-200 bg-[#F3F6FA] p-5 sm:p-6">
                 <h3 className="inline-flex items-center gap-2 font-display text-base font-bold text-[#101B2D]">
                   <ShieldCheck className="h-5 w-5 text-[#224EA2]" aria-hidden="true" />
                   <span>Essential Aftercare Checklist</span>
@@ -231,20 +233,20 @@ export function CuppingPage({ onOpenBooking }: CuppingPageProps) {
         subheading="Answers to common questions about sensations, marks, hygiene, and combining cupping with massage."
       />
 
-      <section className="bg-[#224EA2] py-14 text-white">
+      <section className="bg-[#224EA2] py-12 sm:py-14 text-white">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-5 sm:px-8 md:flex-row md:items-center">
           <div>
-            <h2 className="font-display text-2xl font-bold sm:text-3xl">
+            <h2 className="font-display text-[22px] leading-[1.25] font-bold sm:text-3xl">
               Interested in Cupping Therapy in Preston?
             </h2>
-            <p className="mt-2 text-sm text-blue-100">
+            <p className="mt-2 text-sm leading-relaxed text-blue-100">
               Select Wet (Hijama), Dry, Glass, or Bamboo Cupping in your booking enquiry.
             </p>
           </div>
           <button
             type="button"
             onClick={() => onOpenBooking('Cupping Therapy – Dry Cupping')}
-            className="inline-flex min-h-[46px] shrink-0 items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-bold text-[#224EA2] transition-colors hover:bg-slate-100 cursor-pointer"
+            className="inline-flex min-h-[46px] w-full shrink-0 items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-bold text-[#224EA2] transition-colors hover:bg-slate-100 md:w-auto cursor-pointer"
           >
             BOOK AN APPOINTMENT
           </button>

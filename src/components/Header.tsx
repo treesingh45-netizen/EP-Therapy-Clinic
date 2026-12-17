@@ -32,7 +32,7 @@ export function Header({ currentPage, onNavigate, onOpenBooking }: HeaderProps) 
           <img
             src={CLINIC_INFO.logoSrc}
             alt="EP Therapy Clinic – Elite Performance Therapy"
-            className="h-10 w-auto object-contain sm:h-11"
+            className="h-9 w-auto object-contain sm:h-11"
           />
         </a>
 

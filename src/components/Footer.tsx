@@ -11,7 +11,7 @@ interface FooterProps {
 export function Footer({ onNavigate, onOpenPolicy, onOpenBooking }: FooterProps) {
   return (
     <footer className="bg-[#101B2D] text-slate-300 border-t border-slate-800">
-      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:py-16">
+      <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-14 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4 space-y-5">
             <a
@@ -26,7 +26,7 @@ export function Footer({ onNavigate, onOpenPolicy, onOpenBooking }: FooterProps)
               <img
                 src={CLINIC_INFO.logoSrc}
                 alt="EP Therapy Clinic – Elite Performance Therapy"
-                className="h-10 w-auto object-contain"
+                className="h-9 w-auto object-contain sm:h-10"
               />
             </a>
             <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
@@ -49,7 +49,10 @@ export function Footer({ onNavigate, onOpenPolicy, onOpenBooking }: FooterProps)
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#5486C6]" aria-hidden="true" />
-                <a href={CLINIC_INFO.emailHref} className="hover:text-white transition-colors">
+                <a
+                  href={CLINIC_INFO.emailHref}
+                  className="hover:text-white transition-colors break-all sm:break-normal"
+                >
                   {CLINIC_INFO.email}
                 </a>
               </div>
@@ -58,7 +61,7 @@ export function Footer({ onNavigate, onOpenPolicy, onOpenBooking }: FooterProps)
               <button
                 type="button"
                 onClick={onOpenBooking}
-                className="inline-flex items-center justify-center rounded-lg bg-[#224EA2] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#5486C6] cursor-pointer"
+                className="inline-flex min-h-[44px] w-full items-center justify-center rounded-lg bg-[#224EA2] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#5486C6] sm:w-auto cursor-pointer"
               >
                 BOOK AN APPOINTMENT
               </button>
